@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "S PRIYADHARSAN",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -125.4, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -186, "left": 3.8, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -149.65,
+      "left": 38.4,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -185.8,
+      "left": 144,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "r1:1", "led1:A", "red", [ "v0" ] ],
+    [ "r1:2", "uno:13", "red", [ "v38.4", "h-20.4" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v0", "h-76.4" ] ],
+    [ "btn1:2.r", "uno:2", "red", [ "h48.2", "v29", "h-96" ] ],
+    [ "btn1:1.l", "uno:GND.1", "black", [ "h0", "v-153.6", "h-105.6" ] ]
+  ],
+  "dependencies": {}
+}
