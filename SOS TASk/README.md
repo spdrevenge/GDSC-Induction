@@ -15,7 +15,7 @@ To build a non-blocking, multitasking LED beacon on an Arduino Uno that continuo
 ## Components Used
 * **1 × Arduino Uno** (simulated in Wokwi)
 * **1 × Red LED**
-* ** 1 × 220 Ω Resistor** (current limiting)
+* **1 × 220 Ω Resistor** (current limiting)
 * **1 × 4-Terminal Push Button** (green)
 * **Jumper Wires**
 
@@ -181,7 +181,7 @@ void loop() {
 ##  Submission Links
 
 *  [**Demo Video (YouTube Unlisted, ≥ 1 min):**](https://youtu.be/XJ-1-lkyyoE)
-*  [**Wokwi Simulation:**](https://www.arduino.cc/reference/en/language/functions/time/millis/)
+*  [**Wokwi Simulation:**](https://wokwi.com/projects/484216904418531329)
 *  [**GitHub Repository:**](https://github.com/spdrevenge/GDSC-Induction/tree/SOS-Task)
 
 ---
